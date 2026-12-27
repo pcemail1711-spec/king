@@ -4,7 +4,8 @@
 
 from os import environ
 
-API_ID = int(environ.get("API_ID", ""))
-API_HASH = environ.get("API_HASH", "")
-BOT_TOKEN = environ.get("BOT_TOKEN", "")
+API_ID = int(environ.get("API_ID", "39812599"))
+API_HASH = environ.get("API_HASH", "811c970206e01ae2bc59ff74131fcf96")
+BOT_TOKEN = environ.get("BOT_TOKEN", "
+")
 
